@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "lib":["es2020", "dom"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx"
+  },
+}
